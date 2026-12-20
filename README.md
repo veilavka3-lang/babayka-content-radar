@@ -28,4 +28,4 @@
 
 *Content research, not content copying. Evidence before claims, originality before imitation.*
 
-Copyright © 2026 Maria Valieva. Публичный просмотр исходников; отдельная лицензия пока не выбрана.
+Copyright © 2026 Maria Valieva. Лицензия [MIT](LICENSE).
